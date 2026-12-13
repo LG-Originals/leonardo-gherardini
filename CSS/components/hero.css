@@ -1,0 +1,60 @@
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("../../assets/images/hero-background-unsplash.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 90vh;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  padding: 80px 10%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.hero-section h1 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: var(--titoli);
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+/* solo lo span del titolo: prima la regola colpiva TUTTI gli span del sito */
+.hero-section h1 span {
+  color: var(--link);
+}
+
+.hero-section p {
+  font-weight: 400;
+  font-size: 18px;
+  max-width: 520px;
+  padding: 30px 0;
+  color: var(--corpo);
+}
+
+.hero-section .hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--link);
+  height: 45px;
+  padding: 0 28px;
+  border-radius: 50px;
+  border: 2px solid var(--verde-scuro);
+  background-color: transparent;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-section .hero-button:hover {
+  background-color: var(--foresta);
+  border-color: var(--link);
+  color: var(--logo-chiaro);
+}

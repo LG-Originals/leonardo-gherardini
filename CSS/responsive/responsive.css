@@ -1,0 +1,57 @@
+/* Tablet e telefono */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding: 12px 5%;
+  }
+
+  header nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .menu {
+    display: flex;
+    white-space: nowrap;
+  }
+
+  .menu li {
+    padding: 0 18px 0 0;
+  }
+
+  .nav-button {
+    padding: 8px 18px;
+  }
+
+  .hero-section {
+    min-height: 75vh;
+    padding: 60px 6%;
+  }
+
+  .hero-section p {
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  .latest-section {
+    padding: 3rem 1rem;
+  }
+
+  .bento-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .bento-grid .card,
+  .bento-grid .card:first-child {
+    grid-row: auto;
+    min-height: 240px;
+    padding: 1.5rem;
+  }
+
+  .bento-grid .card:first-child {
+    min-height: 320px;
+  }
+}

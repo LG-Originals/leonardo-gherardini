@@ -4,36 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="CSS/main.css" />
-    <link rel="stylesheet" href="CSS/navbar.css" />
-    <link rel="stylesheet" href="CSS/hero.css" />
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="images/logo/favicon/favicon.ico"
-    />
+    <link rel="stylesheet" href="CSS/components/navbar.css" />
+    <link rel="stylesheet" href="CSS/components/hero.css" />
+    <link rel="stylesheet" href="CSS/responsive/responsive.css" />
+    <link rel="icon" type="image/x-icon" href="assets/logo/favicon.ico" />
     <title>Home | Gherardini Leonardo</title>
     <meta
       name="description"
       content="Home per il mio sito web, è un hub per tutti i miei servizi o idee, esplora tutti i contenuti sulla mia pagina | Gherardini Leonardo"
     />
   </head>
+
   <body>
     <header>
-      <img
-        width="180px"
-        src="images/logo/logo-orizzontale.svg"
-        alt="Logo Leonardo Gherardini"
-      />
-      <nav>
+      <a class="logo" href="index.html">
+        <img
+          width="180"
+          src="assets/logo/logo-orizzontale.svg"
+          alt="Leonardo Gherardini"
+        />
+      </a>
+      <nav aria-label="Navigazione principale">
         <ul class="menu">
           <li><a class="active" href="index.html">Home</a></li>
-          <li><a href="#">Blog</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="#">Progetti</a></li>
           <li><a href="#">Roadmap</a></li>
           <li><a href="#">Interessi</a></li>
         </ul>
       </nav>
-      <button>Scarica il CV</button>
+      <a class="nav-button" href="#">Scarica il CV</a>
     </header>
     <main>
       <div class="hero-section">
@@ -47,9 +47,19 @@
             blog, progetti che mi piacerebbe realizzare e le mie idee. <br />
             Se ti piacerebbe assumermi controlla il mio CV
           </p>
-          <button>Blog</button>
+          <a class="hero-button" href="blog.html">Leggi il Blog</a>
         </div>
       </div>
+      <section class="latest-section">
+        <div class="container">
+          <h2 class="section-title">Ultimi aggiornamenti</h2>
+          <!-- Il contenitore viene popolato automaticamente da JavaScript -->
+          <div id="latest-cards-grid" class="bento-grid"></div>
+        </div>
+      </section>
     </main>
+
+    <script src="data/posts.js"></script>
+    <script src="script/pagine-blog.js"></script>
   </body>
 </html>

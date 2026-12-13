@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | Gherardini Leonardo</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo/favicon.ico" />
+    <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/components/navbar.css" />
+    <link rel="stylesheet" href="CSS/pages/blog.css" />
+    <link rel="stylesheet" href="CSS/responsive/responsive.css" />
+  </head>
+
+  <body>
+    <header>
+      <a class="logo" href="index.html">
+        <img
+          width="180"
+          src="assets/logo/logo-orizzontale.svg"
+          alt="Leonardo Gherardini"
+        />
+      </a>
+      <nav aria-label="Navigazione principale">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a class="active" href="blog.html" aria-current="page">Blog</a>
+          </li>
+          <li><a href="#">Progetti</a></li>
+          <li><a href="#">Roadmap</a></li>
+          <li><a href="#">Interessi</a></li>
+        </ul>
+      </nav>
+      <a class="nav-button" href="#">Scarica il CV</a>
+    </header>
+
+    <main id="blog-app" class="container blog-wrapper">
+      <p class="loading-text">Caricamento articoli...</p>
+      <noscript>Per leggere gli articoli serve JavaScript attivo.</noscript>
+    </main>
+
+    <script src="data/posts.js"></script>
+    <script src="script/pagine-blog.js"></script>
+  </body>
+</html>
