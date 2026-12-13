@@ -1,0 +1,86 @@
+:root {
+  /* Sfondi: nero con una punta di verde */
+  --sfondo: #0a0f0c;
+  --superficie: #0f1612; /* schede, box */
+  --superficie-alta: #16211a; /* hover, elementi in rilievo */
+  --bordo: #1f2e25;
+
+  /* Testo */
+  --testo: #e3ece7; /* lo stesso del logo */
+  --testo-secondario: #93a69a;
+  --testo-tenue: #6b7d72; /* solo per cose decorative */
+
+  /* Verde (dal logo) */
+  --accento: #3cbf7f; /* link, pulsanti, evidenziazioni */
+  --accento-hover: #5fd39a; /* più chiaro al passaggio del mouse */
+  --accento-scuro: #2a8a5c; /* bordi, icone secondarie */
+  --foresta: #1c3d2c; /* sfondi evidenziati, sottolineature */
+
+  /* Testo sopra un fondo verde (es. pulsante pieno) */
+  --su-accento: #07100b;
+
+  /* Stati, da usare solo se servono */
+  --attenzione: #e0b341;
+  --errore: #e5675c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url(../images/wallpapers/hero-background-unsplash.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 90vh;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  background-color: var(--sfondo);
+  padding: 0px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.hero-section h1 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: var(--testo);
+  font-weight: 400;
+  font-size: 64px;
+  width: 80%;
+  margin: 0 0 0 150px;
+}
+
+span {
+  color: var(--accento);
+}
+
+.hero-section p {
+  font-weight: 400;
+  font-size: 18px;
+  width: 30%;
+  margin: 0 0 0 150px;
+  padding: 30px 0;
+  color: var(--testo-secondario);
+}
+
+.hero-section button {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--testo-secondario);
+  width: 115px;
+  height: 45px;
+  margin: 0 0 0 150px;
+  border-radius: 50px;
+  background-color: var(--accento-scuro);
+  border: none;
+}
+
+.hero-section button:hover {
+  background-color: var(--foresta);
+  transition: all 0.3s ease;
+}
