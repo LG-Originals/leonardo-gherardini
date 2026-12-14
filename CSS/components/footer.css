@@ -1,0 +1,57 @@
+.site-footer {
+  background-color: var(--codice-sfondo);
+  border-top: 1px solid var(--bordo);
+  padding: 3rem 10% 2rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand strong {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--titoli);
+}
+
+.footer-brand p {
+  margin-top: 0.4rem;
+  max-width: 320px;
+  font-size: 0.9rem;
+  color: var(--secondario);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+}
+
+.footer-links a {
+  color: var(--secondario);
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: var(--link-hover);
+}
+
+.footer-note {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--bordo);
+  font-size: 0.8rem;
+  color: var(--tenue);
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding: 2.5rem 5% 1.5rem;
+  }
+}

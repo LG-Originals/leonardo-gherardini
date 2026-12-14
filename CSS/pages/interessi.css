@@ -1,0 +1,149 @@
+.story-wrap {
+  padding: 3rem 1.5rem 5rem;
+}
+
+.story-wrap .page-head h1 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--titoli);
+  margin-bottom: 0.5rem;
+}
+
+.story-wrap .page-head p {
+  max-width: 640px;
+  color: var(--secondario);
+  margin-bottom: 3rem;
+}
+
+.story-layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.story-index {
+  position: sticky;
+  top: 100px;
+}
+
+.story-index ul {
+  list-style: none;
+}
+
+.story-index a {
+  display: block;
+  padding: 0.4rem 0 0.4rem 1rem;
+  border-left: 2px solid var(--bordo);
+  font-size: 0.9rem;
+  color: var(--secondario);
+  transition: all 0.25s ease;
+}
+
+.story-index a:hover {
+  color: var(--link-hover);
+}
+
+.story-index a.is-current {
+  border-left-color: var(--link);
+  color: var(--titoli);
+  font-weight: 600;
+}
+
+.story {
+  max-width: 680px;
+}
+
+.chapter {
+  padding-bottom: 3rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--bordo);
+  scroll-margin-top: 100px;
+}
+
+.chapter:last-child {
+  border-bottom: none;
+}
+
+.chapter-num {
+  display: block;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--foresta);
+}
+
+.chapter h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 1.7rem;
+  color: var(--titoli);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.chapter-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin-bottom: 1.25rem;
+}
+
+.chapter-tags li {
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--bordo-campi);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--link);
+}
+
+.chapter p {
+  font-size: 1.05rem;
+  margin-bottom: 1.1rem;
+}
+
+.chapter-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--link);
+}
+
+.chapter-link:hover {
+  color: var(--link-hover);
+}
+
+@media (max-width: 768px) {
+  .story-wrap {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .story-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .story-index {
+    position: static;
+    overflow-x: auto;
+  }
+
+  .story-index ul {
+    display: flex;
+    gap: 0.5rem;
+    white-space: nowrap;
+  }
+
+  .story-index a {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--bordo-campi);
+    border-radius: 999px;
+  }
+
+  .story-index a.is-current {
+    border-color: var(--link);
+  }
+}

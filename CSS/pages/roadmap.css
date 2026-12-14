@@ -1,0 +1,331 @@
+.road-wrap {
+  position: relative;
+  isolation: isolate;
+  padding: 3rem 1.5rem 6rem;
+  overflow: hidden;
+}
+
+/* alone verde dietro al titolo */
+.road-wrap::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  width: 760px;
+  height: 460px;
+  max-width: 100%;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(60, 191, 127, 0.2), transparent);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.road-hero {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+.road-hero h1 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  color: var(--titoli);
+  margin-bottom: 0.5rem;
+}
+
+.road-hero p {
+  color: var(--secondario);
+  font-size: 1.05rem;
+}
+
+.road-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.road-stat {
+  min-width: 130px;
+  padding: 1rem 1.5rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--bordo);
+  border-radius: 16px;
+}
+
+.road-stat strong {
+  display: block;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+.road-stat span {
+  font-size: 0.85rem;
+  color: var(--secondario);
+}
+
+.s-fatto strong { color: var(--link); }
+.s-corso strong { color: var(--avviso); }
+.s-daFare strong { color: var(--secondario); }
+
+/* filtri */
+.road-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+}
+
+.road-chip {
+  --c: var(--link);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  color: var(--corpo);
+  background: transparent;
+  border: 1px solid var(--bordo-campi);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.road-chip i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--c);
+}
+
+.road-chip:hover {
+  border-color: var(--c);
+}
+
+.road-chip.is-active {
+  background-color: var(--foresta);
+  border-color: var(--link);
+  color: var(--titoli);
+  font-weight: 600;
+}
+
+/* timeline */
+.timeline {
+  --fill: 0px;
+  position: relative;
+  list-style: none;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.timeline::before,
+.timeline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.timeline::before {
+  bottom: 0;
+  background: repeating-linear-gradient(to bottom, var(--bordo-campi) 0 6px, transparent 6px 14px);
+  opacity: 0.5;
+}
+
+/* parte già percorsa */
+.timeline::after {
+  height: var(--fill);
+  background: linear-gradient(to bottom, var(--verde-scuro), var(--link));
+  box-shadow: 0 0 14px rgba(60, 191, 127, 0.65);
+  transition: height 1s ease;
+}
+
+.tl-item {
+  --c: var(--link);
+  position: relative;
+  width: 50%;
+  padding: 0 3rem 2.5rem 0;
+}
+
+.tl-item:nth-child(even) {
+  margin-left: 50%;
+  padding: 0 0 2.5rem 3rem;
+}
+
+.tl-node {
+  position: absolute;
+  top: 1.4rem;
+  right: -9px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--sfondo);
+  border: 2px solid var(--bordo-campi);
+  z-index: 2;
+}
+
+.tl-item:nth-child(even) .tl-node {
+  right: auto;
+  left: -9px;
+}
+
+.stato-fatto .tl-node {
+  background-color: var(--link);
+  border-color: var(--link);
+  box-shadow: 0 0 10px rgba(60, 191, 127, 0.6);
+}
+
+.stato-fatto .tl-node::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 4px;
+  height: 8px;
+  border: solid var(--su-verde);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.stato-corso .tl-node {
+  border-color: var(--avviso);
+  background-color: var(--avviso);
+  animation: pulsa 2s infinite;
+}
+
+.stato-prossimo .tl-node {
+  border-color: var(--link);
+}
+
+.stato-futuro .tl-node {
+  border-style: dashed;
+}
+
+@keyframes pulsa {
+  0% { box-shadow: 0 0 0 0 rgba(224, 179, 65, 0.55); }
+  70% { box-shadow: 0 0 0 12px rgba(224, 179, 65, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(224, 179, 65, 0); }
+}
+
+.tl-card {
+  position: relative;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--bordo);
+  border-left: 3px solid var(--c);
+  border-radius: 14px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.tl-card:hover {
+  transform: translateY(-3px);
+  background-color: var(--superficie-alta);
+}
+
+.stato-futuro .tl-card {
+  opacity: 0.75;
+}
+
+.tl-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.tl-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--c);
+}
+
+.tl-track i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--c);
+}
+
+.tl-state {
+  font-size: 0.75rem;
+  color: var(--secondario);
+}
+
+.stato-fatto .tl-state { color: var(--link); }
+.stato-corso .tl-state { color: var(--avviso); }
+
+.tl-card h2 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: var(--titoli);
+  margin-bottom: 0.35rem;
+}
+
+.tl-card p {
+  font-size: 0.92rem;
+  color: var(--secondario);
+}
+
+/* comparsa allo scroll, solo se JavaScript e animazioni sono disponibili */
+.timeline.js-reveal .tl-item {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.timeline.js-reveal .tl-item.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stato-corso .tl-node { animation: none; }
+  .timeline::after { transition: none; }
+}
+
+@media (max-width: 768px) {
+  .road-wrap {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .timeline::before,
+  .timeline::after {
+    left: 18px;
+    transform: none;
+  }
+
+  .tl-item,
+  .tl-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 0 1.75rem 3rem;
+  }
+
+  .tl-node,
+  .tl-item:nth-child(even) .tl-node {
+    left: 10px;
+    right: auto;
+  }
+
+  .road-stat {
+    min-width: 100px;
+    padding: 0.8rem 1rem;
+  }
+}
