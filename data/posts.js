@@ -58,7 +58,7 @@ const POSTS = [
   {
     "slug": "Python",
     "titolo": "La mia learning route di python",
-    "data": "2026-12-14",
+    "data": "2026-12-16",
     "tag": [
       "Programmazione",
       "Python",
