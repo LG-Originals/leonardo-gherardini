@@ -12,5 +12,6 @@ const ROADMAP = [
   { traccia: "python", stato: "fatto", titolo: "Primi giochi da terminale", testo: "Sasso carta forbici e indovina il numero, scritti da me." },
   { traccia: "python", stato: "fatto", titolo: "Mini RPG a turni", testo: "Il primo programma un po' più grande: funzioni, dizionari, danni casuali e pozioni." },
   { traccia: "web", stato: "fatto", titolo: "Sito web personale", testo: "La struttura, il tema scuro e verde, la home e il blog funzionanti." },
-  { traccia: "python", stato: "corso", titolo: "Ricomincio", testo: "Ricomincio la mia learning route su freecode camp" },
+  { traccia: "python", stato: "fatto", titolo: "Ricomincio", testo: "Ricomincio la mia learning route su freecode camp" },
+  { traccia: "python", stato: "corso", titolo: "Funzioni python", testo: "Imparando le funzioni in python" },
 ];
